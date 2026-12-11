@@ -1,0 +1,60 @@
+{
+  "name": "Fieldmark Studio",
+  "tagline": "Illustration and design rooted in place",
+  "description": "See how we turn sketches and colour studies into printed work.",
+  "theme": {
+    "preset": "gallery-neutral"
+  },
+  "header_layout": "minimal",
+  "footer_layout": "compact",
+  "mobile_call_bar": false,
+  "nav": [
+    {
+      "label": "Work",
+      "link": "/work/"
+    },
+    {
+      "label": "Services",
+      "link": "/services/"
+    },
+    {
+      "label": "Process",
+      "link": "/process/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "View the work",
+    "link": "/work/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Fieldmark Studio is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}
