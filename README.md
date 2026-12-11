@@ -2,6 +2,8 @@
 
 A fictional starting point for the portfolio and creative studios design family. Everything about Fieldmark Studio is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-06-portfolio-and-creative-studios/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-06-portfolio-and-creative-studios/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Fieldmark Studio home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Fieldmark Studio home page on a phone" width="22%">
